@@ -89,3 +89,8 @@ Application settings are in `src/main/resources/application.properties`.
 ## Author
 
 **Abdellah Cherkaoui**: [GitHub](https://github.com/AbdellahCHERKAOUI)
+
+## Roadmap
+
+- [ ] Add Account Aggregate
+- [ ] Add Query Handlers
